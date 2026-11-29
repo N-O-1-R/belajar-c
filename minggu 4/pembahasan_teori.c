@@ -17,6 +17,8 @@ int main (){
     */
 
     /*
+ Catatan: body minimal 0x dieksekusi, 
+    karena pengecekan dilakukan sebelum mengekseskusi body
     1. inisialisasi i=1; --> hanya dieksekusi 1x saja
     2. cek kondisi apakah 1<=10 --> YA
     3. eksekusi body

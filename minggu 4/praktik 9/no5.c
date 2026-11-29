@@ -3,12 +3,6 @@
 
 int main (){
 
-    // 5. Gunakan loop for untuk mendefinisikan apakah sebuah bilangan adalah bilangan pima
-// atau bukan
-// input : 27
-// output : Bilangan adalah bilangan prima
-// dan jika 1 atau dibawahnya maka output : Bilangan adalah 1 atau dibawahnya
-
     int input;
     int i;
     printf("masukkan angka: ");
